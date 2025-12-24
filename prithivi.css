@@ -1,0 +1,70 @@
+img{
+    height: 300px;
+    width: 300px;
+    
+}
+section{
+    display: flex;
+    margin: 15px;
+    border: 30px;
+}
+.aa{
+    border: 5px solid  red ;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 10px 10px  10px;
+    justify-content: center;
+    align-items: center;
+}
+.prithi{
+    display: flex;
+    justify-content: space-evenly;
+}
+button{
+    color: red;
+    font-size: larger;
+    border-radius: 14px;
+    animation: 3s vv infinite;
+}
+.bb{
+    color: blue;
+}
+button:hover{
+    background-color: red ;
+    color: white;
+}
+img:hover{
+    height: 400px;
+    width: 400px;
+    
+
+}
+.aa:hover{
+    background-color:pink;
+    color: black;
+}
+body{
+    background-color: pink;
+    animation: 3s vv infinite;
+}
+@keyframes vv{
+     0%{
+        background-color: red ;
+     }
+     20%{
+        background-color: yellow ;
+     }
+     40%{
+        background-color: green ;
+     }
+     60%{
+        background-color: blue;
+     }
+     80%{
+        background-color: grey ;
+     }
+     100%{
+        background-color: orange ;
+     }
+
+}
